@@ -1,0 +1,25 @@
+# Thu muc tam va ket qua bien dich cua Vivado
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.srcs/utils_1/
+.Xil/
+
+# File log va file bien dich nhi phan
+*.log
+*.jou
+*.str
+*.pb
+*.dcp
+*.bit
+*.bin
+
+# Thu muc Build tam cua Vitis / SDK / Python
+sw/*/Debug/
+sw/*/Release/
+sw/.metadata/
+__pycache__/
+*.pyc
+*.gen/
